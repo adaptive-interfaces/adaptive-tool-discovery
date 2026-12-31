@@ -144,7 +144,8 @@ The registry is owned by the team whose tools it describes.
 It does not live in the ATD repo.
 
 Use one file per tool surface, not one monolithic registry file.
-A single file across many tool surfaces becomes slow and fragile to update (re-verification runs must search hundreds of lines to find and update
+A single file across many tool surfaces becomes slow and fragile to update
+(re-verification runs must search hundreds of lines to find and update
 the correct entries, increasing the risk of missed or duplicate updates).
 
 Recommended structure:
